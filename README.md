@@ -41,7 +41,7 @@ The sound is built from layers: a **Drone** (the chords), two sequences (**Seq**
    **Atmosphere**: Rain, Wind, Space and Tape (lo-fi over the whole track).
 8. **Hold GLO** to save.
 
-The key-by-key reference is in [MANUALE.md](MANUALE.md) (in Italian).
+The key-by-key reference is in [MANUAL.md](MANUAL.md).
 
 ## What changes from Nachtfahrt
 

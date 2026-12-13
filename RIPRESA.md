@@ -4,7 +4,7 @@ Ho il piano free: risparmia, leggi solo il necessario, niente suite di test comp
 richiesta, controlla che la build su GitHub riesca, risposta breve. Se una richiesta è costosa, avvisami prima.
 Raccolgo le correzioni in un unico messaggio. Prima di modificare, aspetta la mia richiesta.
 
-Leggi MANUALE.md (funzioni di ogni tasto). Codice compilato: firmware/src (dsp/amb.c, dsp/amb.h, app/ui.c, gfx.c); i .c
+Leggi MANUAL.md (funzioni di ogni tasto). Codice compilato: firmware/src (dsp/amb.c, dsp/amb.h, app/ui.c, gfx.c); i .c
 nella radice non li ho modificati. Prova rapida: host/build_host.sh e build/host/amb_host (script di comandi: "tap", "turn",
 "tapkey", "shot", "wav"...). Dopo modifiche ai testi: python3 tools/gen_words.py firmware/words.tsv web/words <header
 temporaneo>; includi i nuovi file di web/words. Se la build GitHub fallisce scaricando l'SDK da gitee, rilancia il job.
