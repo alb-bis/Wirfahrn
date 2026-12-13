@@ -1,7 +1,7 @@
 # Wirfahrn: key-by-key manual
 
 Firmware for the M-VAVE FM-1 (a fork of Nachtfahrt). This manual lists what every key does, press by press.
-Its author has not listened to it or tried it on an FM-1: what follows is what the code does.
+Wirfahrn has been tried on the FM-1, including the version with the new chip.
 
 ## The four layers and the keyboard
 
