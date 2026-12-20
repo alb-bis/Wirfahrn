@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wirfahrn: cheat sheet</title>
+<style>
+  @page { size: A4; margin: 10mm; }
+  :root { --bg: #0c1718; --card: #12262a; --ink: #e4efec; --dim: #8fb0ab; --acc: #e0b25c; --acc2: #d9a85b; }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); }
+  body { margin: 0 auto; max-width: 1100px; padding: 24px 22px 28px; background: var(--bg); color: var(--ink);
+         font: 14px/1.42 "Jost", "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif; }
+  header { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+           border-bottom: 1px solid #25464b; padding-bottom: 10px; margin-bottom: 16px; }
+  h1 { margin: 0; font-size: 30px; letter-spacing: .04em; color: var(--acc); font-weight: 600; }
+  header p { margin: 0; color: var(--dim); font-size: 13px; }
+  .grid { column-count: 3; column-gap: 12px; }
+  section { display: inline-block; width: 100%; margin: 0 0 12px; background: var(--card); border: 1px solid #1f3d42; border-radius: 8px; padding: 10px 12px 11px; break-inside: avoid; }
+  h2 { margin: 0 0 6px; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--acc2); font-weight: 600; }
+  dl { margin: 0; }
+  dt { display: inline; font-weight: 600; color: var(--acc); }
+  dd { display: inline; margin: 0; }
+  dd::after { content: ""; display: block; margin-bottom: 4px; }
+  dt::after { content: "  "; }
+  .k { font-weight: 600; color: var(--ink); }
+  .note { color: var(--dim); font-size: 12.5px; }
+  footer { margin-top: 14px; color: var(--dim); font-size: 12px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  a { color: var(--acc); }
+  @media (max-width: 860px) { .grid { column-count: 2; } }
+  @media (max-width: 560px) { .grid { column-count: 1; } }
+  @media print {
+    html, body { background: #fff; color: #111; }
+    body { padding: 0; max-width: none; font-size: 10.6px; line-height: 1.32; }
+    h1 { color: #7a5410; font-size: 24px; }
+    header { border-color: #bbb; margin-bottom: 8px; padding-bottom: 6px; }
+    header p, .note, footer { color: #555; }
+    section { background: #fff; border: 1px solid #bbb; padding: 6px 8px 6px; }
+    .grid { column-gap: 8px; }
+    section { margin-bottom: 8px; }
+    h2 { color: #8a5a10; margin-bottom: 4px; }
+    dt { color: #7a5410; }
+    .k { color: #111; }
+    a { color: #7a5410; }
+    dd::after { margin-bottom: 2px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>WIRFAHRN</h1>
+  <p>Cheat sheet for the M-VAVE FM-1 firmware. A generative electronic music machine: a night motorway, a breathing drone, circling sequences and a lead to play over them.</p>
+</header>
+<div class="grid">
+<section>
+  <h2>Layers and keyboard</h2>
+  <dl>
+    <dt>Layers</dt><dd>Drone (the chords), Seq, Seq 2, Lead, and the Atmosphere (noise).</dd>
+    <dt>Keyboard</dt><dd>Chromatic, the first key is F. It plays the Lead, up to 6 notes in single.</dd>
+    <dt>Levels</dt><dd>Each layer has its own level (GLO, Lines) and its own mute (PERFORM or Lines).</dd>
+    <dt>Mutes</dt><dd>Removing a mute acts at the start of the next bar. Setting a mute stops the layer at once.</dd>
+    <dt>Start</dt><dd>Pieces start with Seq and Seq 2 stopped. Start them from GLO (Lines) or PERFORM.</dd>
+  </dl>
+</section>
+<section>
+  <h2>The big knobs</h2>
+  <dl>
+    <dt>PRESETS</dt><dd>Chooses the piece. A menu: stay still for 1.5 s to select.</dd>
+    <dt>ALGORITHM</dt><dd>HOME: the mode (scale). On a layer&#x27;s pages: the voice. On Chords: the character of the chord walk.</dd>
+    <dt>SELECT</dt><dd>The 12 Leads, on HOME and on any page with no function of its own. On LFO: the layer. On Pattern: the 8 named patterns. On the drums: the kit.</dd>
+    <dt>MASTER</dt><dd>Volume.</dd>
+    <dt>K1-K4</dt><dd>The four values of the page. Names are on the screen.</dd>
+  </dl>
+</section>
+<section>
+  <h2>HOME, FX, ENV</h2>
+  <dl>
+    <dt>HOME</dt><dd>K1 Filter, K2 Evolve, K3 Tempo, K4 Drift. Hold OCT+ for 2 s: automatic generation on and off.</dd>
+    <dt>FX</dt><dd>Space: Echo, Echo time, Feedback, Redux (not saved). Again, Atmos: K1 Rain, K2 Wind, K3 Space, K4 Tape.</dd>
+    <dt>ENV</dt><dd>Drone: Pedal, Reso, Phaser, Attack. Again: Colour, Release, Reverb, Echo.</dd>
+  </dl>
+</section>
+<section>
+  <h2>LFO</h2>
+  <dl>
+    <dt>LFO</dt><dd>SELECT the layer (Drone, Seq, Lead, Seq 2, Atmos). K1 Shape, K2 Rate (musical time, from 4 bars to 1/32), K3 Depth (0 is off), K4 Polarity (Bipolar, Up, Down). Not saved.</dd>
+    <dt>Again</dt><dd>Move: SELECT the layer; Width, Time, Rate, Intro. Then the Lead: Phrases, Octave, Glide, Vibrato. Then its sound, then the LFO again.</dd>
+  </dl>
+</section>
+<section>
+  <h2>ARP, SEQ, EDIT</h2>
+  <dl>
+    <dt>ARP</dt><dd>The Lead&#x27;s arpeggiator: Mode (Off, Up, Down, Up-Down, Random), Rate (1/4 to 1/32), Octaves (1-3), Gate. Not saved. Again: the Seq pages.</dd>
+    <dt>SEQ</dt><dd>Sequence 2: Zahlen, Octave, Length, Level. Again: sound, then Pattern (K1 lane, K2 Accent, K3 Zahlen, K4 Auto or Pattern; white keys are the steps). Zahlen (K3) applies to Seq and Seq 2 together.</dd>
+    <dt>EDIT</dt><dd>Chords, eight slots: K1 slot (the keys set the root), K2 type, K3 voicing, K4 Endless or Loop.</dd>
+  </dl>
+</section>
+<section>
+  <h2>SAVE, GLO, PLAY</h2>
+  <dl>
+    <dt>SAVE</dt><dd>Atmosphere: Density, Width, Drift, Air. Again: sound.</dd>
+    <dt>GLO</dt><dd>Lines: K1 Drone, K2 Seq, K3 Seq 2, K4 Lead, volume 0-100. A stopped layer shows 0; raise it and it comes in on the bar. Again: Setup (Tune, MIDI out, Lights, Save). Again: Key (Memory, Root, Mode, Transpose). Hold GLO: save (it also saves by itself).</dd>
+    <dt>PLAY</dt><dd>Start and stop.</dd>
+  </dl>
+</section>
+<section>
+  <h2>REC and SEL</h2>
+  <dl>
+    <dt>REC, one tap</dt><dd>Records the Sequence. Each note is one step, up to 8 notes (8 steps), more: 16. A tap on REC ends earlier.</dd>
+    <dt>REC, double tap</dt><dd>Dub Hold: the echo repeats what it holds.</dd>
+    <dt>REC, held</dt><dd>The grid of 16 effects on the white keys from F3 up.</dd>
+    <dt>SEL</dt><dd>PERFORM: the keys play the Lead; knobs Ph.Drone, Wet, Rise, Sweep. With SEL held: white keys 7-11 are the moves, 6 the mix, the highest makes the Lead forget. Hold SEL: Lock.</dd>
+  </dl>
+</section>
+<section>
+  <h2>Drums: OCT- / OCT+</h2>
+  <dl>
+    <dt>OCT+</dt><dd>Switches the drum machine on and off (elsewhere than the Sequence, Lead and Seq 2 pages, where it is the octave).</dd>
+    <dt>OCT-</dt><dd>Next pattern, 13 from the softest to the most aggressive: Boom Bap, House, Cassa, New Wave, Dekadenz, Dritto, Motorik, Dembow, Amen, Electro, Italo, Love, Dubbin&#x27;.</dd>
+    <dt>SELECT</dt><dd>The kit: Wirfahrn, 707, 808, 909, Linn, 303, Eleganz.</dd>
+    <dt>K1-K4</dt><dd>Kick, Snare, Hi-hat, Bass. A menu: None, then its sounds. Stay still for 1.5 s to select.</dd>
+  </dl>
+</section>
+<section>
+  <h2>Quantized</h2>
+  <dl>
+    <dt>Next 1 or 3</dt><dd>Voices, drum changes, LFO shape, rate and polarity.</dd>
+    <dt>Start of bar</dt><dd>Levels brought back in, Length, Grid, Octave, Root, Mode, Transpose, chord slots, named patterns, the Lead forgetting.</dd>
+    <dt>Next eighth</dt><dd>The effects grid and Dub Hold.</dd>
+    <dt>Immediate</dt><dd>Setting mutes and continuous knobs. When stopped, everything is immediate.</dd>
+    <dt>New piece</dt><dd>The old one fades out up to the start of a bar, then the new one rises.</dd>
+  </dl>
+</section>
+</div>
+<footer>
+  <span>Wirfahrn by alb:bis, a fork of Nachtfahrt.</span>
+  <span><a href="https://github.com/alb-bis/wirfahrn">github.com/alb-bis/wirfahrn</a></span>
+</footer>
+</body>
+</html>
