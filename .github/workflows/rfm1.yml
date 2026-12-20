@@ -12,7 +12,7 @@ on:
 permissions:
   contents: write
 env:
-  FM1VST_REF: e50e77ec41dedd8d8c041186a7d01978c80570e2   # Quixotic7/FM1VST rfm1-manager: the .rfm1 toolchain and Wirfahrn's glue
+  FM1VST_REF: e11f61153009ae24bd34b1877822bb2b313590f5   # Quixotic7/FM1VST rfm1-manager: the .rfm1 toolchain and Wirfahrn 1.0.2 glue (added after e50e77e)
   FIRMWARE_DIR: Wirfahrn
   CORE_ID: wirfahrn
 jobs:
