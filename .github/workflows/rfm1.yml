@@ -39,7 +39,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m pip install Pillow fonttools
+      - name: Pillow with Raqm (the font generators need it)
+        run: |
+          set -euo pipefail
+          brew install libraqm fribidi harfbuzz freetype
+          python -m pip install Pillow fonttools
+          if ! python -c "from PIL import features; raise SystemExit(0 if features.check('raqm') else 1)"; then
+            echo "wheel has no raqm: building Pillow from source"
+            python -m pip install --force-reinstall --no-binary Pillow Pillow
+          fi
+          python -c "from PIL import features; print('raqm', features.check('raqm'))"
       - name: Build and check the .rfm1
         working-directory: fm1vst
         run: |
