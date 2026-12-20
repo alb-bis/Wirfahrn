@@ -4,5 +4,6 @@
   "kinds": "synth",
   "image": "docs/img/wirfahrn-home.png",
   "sounds": "CC0: piano from the Virtual Community Sample Library (VCSL)",
-  "verify": "hub-4d666fcf"
+  "verify": "hub-4d666fcf",
+  "video": "https://raw.githubusercontent.com/alb-bis/wirfahrn/main/docs/wirfahrn-reel.mp4"
 }
